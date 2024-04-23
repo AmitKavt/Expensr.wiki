@@ -2,7 +2,7 @@ Terms of Use & Privacy Policy
 
 Last updated Apr 23, 2024
 
-By using Expensr you accept and agree to be bound by Fleur Terms of Use, Fleur Privacy Policy.
+By using Expensr you accept and agree to be bound by Expensr Terms of Use, and Expensr Privacy Policy.
 
 Expensr Terms of Use
 Expensr is free to use application.
